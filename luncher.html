@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Galaxy Core - Launcher</title>
+
+<style>
+
+/* Reset */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #020111, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  width:100%;
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.navbar a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.navbar a:hover {
+  color:#00f7ff;
+  text-shadow:0 0 10px #00f7ff;
+}
+
+/* Hero */
+.hero {
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1 {
+  font-size:60px;
+  text-shadow:0 0 30px cyan;
+  margin-bottom:20px;
+}
+
+.hero p {
+  max-width:800px;
+  line-height:1.8;
+  font-size:18px;
+  color:#ccc;
+}
+
+/* Section */
+.section {
+  padding:100px 20px;
+  text-align:center;
+}
+
+.section h2 {
+  margin-bottom:20px;
+  text-shadow:0 0 15px cyan;
+}
+
+.section p {
+  max-width:900px;
+  margin:auto;
+  line-height:1.8;
+  color:#ccc;
+}
+
+/* Cards */
+.cards {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin:20px;
+  padding:25px;
+  width:260px;
+  border-radius:15px;
+  transition:0.4s;
+}
+
+.card:hover {
+  transform:scale(1.1);
+  box-shadow:0 0 20px cyan;
+}
+
+/* Footer */
+footer {
+  padding:20px;
+  text-align:center;
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2>🌌 GALAXY</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="planets.html">Planets</a>
+    <a href="explore.html">Explore</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>WELCOME TO THE UNIVERSE</h1>
+    <p>
+      The universe is everything that exists — space, time, matter, and energy.  
+      It contains billions of galaxies, each with billions of stars and countless planets.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>🌠 What is Space?</h2>
+  <p>
+    Space is a vast, seemingly infinite expanse that exists beyond Earth’s atmosphere.
+    It contains stars, planets, black holes, nebulae, and many other cosmic structures.
+    Despite its emptiness, space is full of energy, radiation, and gravitational forces.
+  </p>
+</section>
+
+<section class="section">
+  <h2>🚀 Explore the Cosmos</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Galaxies</h3>
+      <p>Massive systems of stars, gas, dust, and dark matter bound by gravity.</p>
+    </div>
+
+    <div class="card">
+      <h3>Stars</h3>
+      <p>Huge glowing spheres of hot gas that produce light and heat through nuclear fusion.</p>
+    </div>
+
+    <div class="card">
+      <h3>Planets</h3>
+      <p>Celestial bodies that orbit stars and may support environments like Earth.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>🌌 Mystery of the Universe</h2>
+  <p>
+    Scientists continue to explore the universe using telescopes and space missions.
+    There are still many unanswered questions about dark matter, dark energy,
+    black holes, and the origin of the universe itself.
+  </p>
+</section>
+
+<footer>
+  <p>💀 GALAXY CORE • LAUNCH COMPLETE 💀</p>
+</footer>
+
+</body>
+</html>

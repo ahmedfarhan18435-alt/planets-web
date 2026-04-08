@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Saturn</title>
+
+<style>
+
+/* Reset */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #020111, #000);
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.navbar a {
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.navbar a:hover {
+  color:#00f7ff;
+  text-shadow:0 0 10px #00f7ff;
+}
+
+/* Container */
+.container {
+  padding:120px 20px;
+  text-align:center;
+}
+
+.container h1 {
+  font-size:50px;
+  margin-bottom:20px;
+  text-shadow:0 0 20px gold;
+}
+
+.container img {
+  width:320px;
+  border-radius:15px;
+  margin:20px 0;
+  box-shadow:0 0 30px gold;
+  transition:0.4s;
+}
+
+.container img:hover {
+  transform:scale(1.1);
+}
+
+.container p {
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  color:#ccc;
+}
+
+/* Info cards */
+.cards {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin:15px;
+  padding:20px;
+  width:220px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:scale(1.1);
+  box-shadow:0 0 15px gold;
+}
+
+footer {
+  padding:20px;
+  text-align:center;
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2>♄ Saturn</h2>
+  <a href="planets.html">⬅ Back</a>
+</header>
+
+<div class="container">
+  <h1>Saturn</h1>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg">
+
+  <p>
+    Saturn is the sixth planet from the Sun and is famous for its stunning ring system.
+    It is a gas giant composed mainly of hydrogen and helium.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Distance</h3>
+      <p>About 1.4 billion km from the Sun</p>
+    </div>
+
+    <div class="card">
+      <h3>Size</h3>
+      <p>Second largest planet in the Solar System</p>
+    </div>
+
+    <div class="card">
+      <h3>Rings</h3>
+      <p>Made of ice, rock, and dust particles</p>
+    </div>
+
+    <div class="card">
+      <h3>Moons</h3>
+      <p>Has over 80 known moons</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>💀 GALAXY CORE • SATURN PAGE 💀</p>
+</footer>
+
+</body>
+</html>

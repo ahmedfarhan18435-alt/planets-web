@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Galaxy Core - Solar System</title>
+
+<style>
+
+/* Reset */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #020111, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  width:100%;
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.navbar a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.navbar a:hover {
+  color:#00f7ff;
+  text-shadow:0 0 10px #00f7ff;
+}
+
+/* Hero */
+.hero {
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1 {
+  font-size:60px;
+  text-shadow:0 0 30px orange;
+  margin-bottom:20px;
+}
+
+.hero p {
+  max-width:800px;
+  line-height:1.8;
+  font-size:18px;
+  color:#ccc;
+}
+
+/* Section */
+.section {
+  padding:100px 20px;
+  text-align:center;
+}
+
+.section h2 {
+  margin-bottom:20px;
+  text-shadow:0 0 15px orange;
+}
+
+.section p {
+  max-width:900px;
+  margin:auto;
+  line-height:1.8;
+  color:#ccc;
+}
+
+/* Cards */
+.cards {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin:20px;
+  padding:20px;
+  width:260px;
+  border-radius:15px;
+  transition:0.4s;
+  cursor:pointer;
+}
+
+.card:hover {
+  transform:scale(1.1);
+  box-shadow:0 0 20px orange;
+}
+
+.card img {
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* Footer */
+footer {
+  padding:20px;
+  text-align:center;
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2>🌌 GALAXY</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="planets.html">Planets</a>
+    <a href="explore.html">Explore</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>THE SOLAR SYSTEM</h1>
+    <p>
+      The Solar System consists of the Sun and everything bound to it by gravity,
+      including planets, moons, asteroids, comets, and other celestial objects.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>☀️ The Sun</h2>
+  <p>
+    The Sun is a massive star at the center of the Solar System.
+    It provides light, heat, and energy that make life possible on Earth.
+  </p>
+</section>
+
+<section class="section">
+  <h2>🪐 Planets</h2>
+
+  <div class="cards">
+
+    <div class="card" onclick="window.location.href='mercury.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg">
+      <h3>Mercury</h3>
+      <p>The closest planet to the Sun.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='venus.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg">
+      <h3>Venus</h3>
+      <p>Earth’s twin in size.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='earth.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg">
+      <h3>Earth</h3>
+      <p>The only planet that supports life.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='mars.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg">
+      <h3>Mars</h3>
+      <p>The red planet.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='jupiter.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg">
+      <h3>Jupiter</h3>
+      <p>The largest planet.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='saturn.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg">
+      <h3>Saturn</h3>
+      <p>Famous for its rings.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='uranus.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg">
+      <h3>Uranus</h3>
+      <p>An ice giant planet.</p>
+    </div>
+
+    <div class="card" onclick="window.location.href='neptune.html'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg">
+      <h3>Neptune</h3>
+      <p>The farthest planet.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>💀 GALAXY CORE 💀</p>
+</footer>
+
+</body>
+</html>

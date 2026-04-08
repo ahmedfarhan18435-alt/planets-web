@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jupiter</title>
+
+<style>
+
+/* Reset */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #020111, #000);
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+}
+
+.navbar a {
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.navbar a:hover {
+  color:#00f7ff;
+  text-shadow:0 0 10px #00f7ff;
+}
+
+/* Container */
+.container {
+  padding:120px 20px;
+  text-align:center;
+}
+
+.container h1 {
+  font-size:50px;
+  margin-bottom:20px;
+  text-shadow:0 0 20px orange;
+}
+
+.container img {
+  width:300px;
+  border-radius:15px;
+  margin:20px 0;
+  box-shadow:0 0 30px orange;
+  transition:0.4s;
+}
+
+.container img:hover {
+  transform:scale(1.1);
+}
+
+.container p {
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  color:#ccc;
+}
+
+/* Info cards */
+.cards {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin:15px;
+  padding:20px;
+  width:220px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:scale(1.1);
+  box-shadow:0 0 15px orange;
+}
+
+footer {
+  padding:20px;
+  text-align:center;
+  color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <h2>♃ Jupiter</h2>
+  <a href="planets.html">⬅ Back</a>
+</header>
+
+<div class="container">
+  <h1>Jupiter</h1>
+
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg">
+
+  <p>
+    Jupiter is the largest planet in the Solar System and is known as a gas giant.
+    It is mostly made of hydrogen and helium and has a strong magnetic field and many moons.
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Distance</h3>
+      <p>About 778 million km from the Sun</p>
+    </div>
+
+    <div class="card">
+      <h3>Size</h3>
+      <p>Largest planet in the Solar System</p>
+    </div>
+
+    <div class="card">
+      <h3>Composition</h3>
+      <p>Mostly hydrogen and helium gas</p>
+    </div>
+
+    <div class="card">
+      <h3>Moons</h3>
+      <p>Has over 90 known moons</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>💀 GALAXY CORE • JUPITER PAGE 💀</p>
+</footer>
+
+</body>
+</html>
